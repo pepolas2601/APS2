@@ -1,0 +1,139 @@
+/* ======== Layout com caixas menores ======== */
+.grid-linhas {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Cada linha com 2 cards lado a lado */
+.linha {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Cada bloco (Energia, Combustíveis, etc.) como um “card” */
+.grupo {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover sutil */
+.grupo:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Linhas com contraste leve */
+.linha1 {
+  background-color: transparent; /* fundo da linha fica neutro */
+}
+.linha2 {
+  background-color: rgba(230, 255, 230, 0.4); /* contraste suave */
+}
+
+/* Títulos e campos */
+h3 {
+  margin: 0 0 10px 0;
+  color: #1b5e20;
+  font-size: 1.1rem;
+  border-bottom: 2px solid rgba(0, 121, 107, 0.2);
+  padding-bottom: 4px;
+}
+
+label {
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 6px 8px;
+  margin-top: 3px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+}
+/* ======= NOVO FUNDO ======= */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #b2dfdb, #e0f2f1, #c8e6c9);
+  /* tons suaves de verde e azul */
+}
+
+/* Container central levemente translúcido */
+.container {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  width: min(1000px, 94%);
+  padding: 20px 24px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+/* ====== BOTÃO CALCULAR MODERNO ====== */
+button {
+  background: linear-gradient(135deg, #009688, #00796b);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  display: block;
+  margin: 20px auto 10px auto;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #26a69a, #009688);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 121, 107, 0.3);
+}
+
+button:active {
+  transform: scale(0.98);
+  box-shadow: 0 3px 8px rgba(0, 121, 107, 0.25);
+}
+
+/* ====== CARD DO RESULTADO ====== */
+#resultado {
+  background: #ffffff;
+  border: 2px solid rgba(0, 121, 107, 0.3);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 25px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #1b5e20;
+}
+
+#resultado h3 {
+  color: #00796b;
+  border-bottom: 2px solid rgba(0, 121, 107, 0.2);
+  padding-bottom: 4px;
+}
+
+#resultado p strong {
+  color: #004d40;
+}
+
+#resultado ul {
+  margin-left: 20px;
+  line-height: 1.5;
+}
